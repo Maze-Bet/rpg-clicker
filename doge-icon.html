@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Doge Icon</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #f0f0f0;
+        }
+        .doge-icon {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, #f2a330 0%, #d8a030 100%);
+            border-radius: 50%;
+            position: relative;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .eye {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 50%;
+        }
+        .eye.left {
+            top: 70px;
+            left: 80px;
+        }
+        .eye.right {
+            top: 70px;
+            right: 80px;
+        }
+        .pupil {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: black;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .mouth {
+            position: absolute;
+            width: 140px;
+            height: 80px;
+            border-bottom: 15px solid #cc8b00;
+            border-radius: 0 0 70px 70px;
+            bottom: 60px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body>
+    <div class="doge-icon">
+        <div class="eye left">
+            <div class="pupil"></div>
+        </div>
+        <div class="eye right">
+            <div class="pupil"></div>
+        </div>
+        <div class="mouth"></div>
+    </div>
+</body>
+</html>

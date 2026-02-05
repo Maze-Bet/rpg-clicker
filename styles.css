@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    width: 90%;
+    max-width: 800px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(90deg, #ffcc00 0%, #ff9900 100%);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.click-area {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+.click-area:active {
+    transform: scale(0.95);
+}
+
+#dogeImg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.click-text {
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: bold;
+    color: #333;
+}
+
+.upgrades {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.upgrades h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 1.8em;
+}
+
+.upgrade-item, .auto-click-item {
+    background: #f9f9f9;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.upgrade-item h3, .auto-click-item h3 {
+    color: #ff9900;
+    margin-bottom: 10px;
+}
+
+.upgrade-item p, .auto-click-item p {
+    margin: 5px 0;
+    text-align: center;
+}
+
+.cost {
+    font-weight: bold;
+    color: #ff6600;
+}
+
+.buy-btn {
+    background: linear-gradient(90deg, #4CAF50, #2E7D32);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.buy-btn:hover {
+    background: linear-gradient(90deg, #45a049, #1B5E20);
+}
+
+.buy-btn:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .game-container {
+        width: 95%;
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+    
+    .click-area {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .stats {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
